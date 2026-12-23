@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#100b16">
+<title>A Little Universe of Love ♡</title>
+<style>
+:root{--bg:#100b16;--pink:#f4b9d0;--soft:#d9a8c4;--white:#fff4fa;--muted:#c7b2c2}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(ellipse at 50% 0%,#35203a 0%,#170f20 38%,#0c0911 100%);color:var(--white);font-family:Georgia,'Times New Roman',serif;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+nav{position:sticky;top:0;z-index:10;display:flex;justify-content:center;gap:clamp(12px,4vw,42px);padding:17px 12px;background:#100b16d9;border-bottom:1px solid #eab5d52a;backdrop-filter:blur(12px);font-size:clamp(11px,2.7vw,15px);letter-spacing:.06em}
+nav a:hover{color:var(--pink)}
+section{padding:76px 20px;max-width:1000px;margin:auto;text-align:center;position:relative}
+.hero{min-height:88vh;display:flex;flex-direction:column;justify-content:center;align-items:center;padding-top:65px}
+.eyebrow{letter-spacing:.28em;text-transform:uppercase;color:var(--soft);font-size:11px}
+h1{font-size:clamp(48px,11vw,100px);font-weight:normal;font-style:italic;line-height:1.05;margin:22px 0;color:#ffd8e8;text-shadow:0 0 28px #ef9bc866}
+.subtitle{font-size:clamp(17px,4vw,24px);font-style:italic;color:#e9cbd9}
+.rule{width:130px;height:1px;background:linear-gradient(90deg,transparent,var(--pink),transparent);margin:24px auto}
+.btn{display:inline-block;border:1px solid #eab5d5a8;border-radius:40px;padding:13px 25px;color:#ffe3ef;background:#ffffff08;letter-spacing:.04em;cursor:pointer;font:inherit;transition:.25s}
+.btn:hover{background:#eab5d522;transform:translateY(-2px);box-shadow:0 0 25px #eab5d544}
+.stars{position:fixed;inset:0;pointer-events:none;z-index:-1;overflow:hidden}
+.star{position:absolute;width:2px;height:2px;border-radius:50%;background:#fff;box-shadow:0 0 8px 2px #f8c8e7;animation:twinkle 3s infinite ease-in-out}
+@keyframes twinkle{0%,100%{opacity:.2;transform:scale(.7)}50%{opacity:1;transform:scale(1.7)}}
+.float-heart{position:fixed;bottom:-30px;color:#f2aeca;opacity:.5;pointer-events:none;animation:rise linear forwards;z-index:0}
+@keyframes rise{to{transform:translateY(-110vh) rotate(35deg);opacity:0}}
+h2{font-size:clamp(32px,7vw,52px);font-weight:normal;font-style:italic;color:var(--pink);margin:0 0 15px}
+.lead{color:var(--muted);line-height:1.8;max-width:650px;margin:0 auto 30px}
+.heart-stage{min-height:440px;display:flex;align-items:center;justify-content:center;position:relative;margin:15px auto;max-width:700px}
+.word-heart{position:relative;width:min(88vw,540px);height:min(78vw,440px);max-height:440px}
+.love-word{position:absolute;left:50%;top:50%;white-space:nowrap;color:#ffd3e5;font-size:clamp(10px,2.1vw,16px);text-shadow:0 0 10px #ff9fc9;opacity:0;transform:translate(-50%,-50%) scale(.65);transition:transform 1.8s cubic-bezier(.2,.8,.2,1),opacity .8s}
+.word-heart.formed .love-word{opacity:1;transform:translate(calc(-50% + var(--x)),calc(-50% + var(--y))) scale(1)}
+.word-heart .love-word.center{font-size:clamp(20px,5vw,34px);font-style:italic;color:#fff0f7;text-shadow:0 0 22px #ff8dbf}
+.heart-hint{font-size:13px;color:#c9aabc}
+.letter{max-width:720px;margin:30px auto 0;padding:clamp(25px,6vw,48px);text-align:left;background:linear-gradient(145deg,#291a2a,#17101e);border:1px solid #eab5d544;border-radius:8px;box-shadow:0 20px 70px #0006;position:relative}
+.letter:before{content:"";position:absolute;inset:9px;border:1px solid #eab5d522;pointer-events:none}
+.letter h3{font-size:25px;font-style:italic;color:#f6c6da;font-weight:normal}
+.letter p{line-height:1.9;color:#eadce5;font-size:17px}
+.signature{text-align:right;color:#f4b9d0!important;font-style:italic}
+.memory-box{max-width:700px;margin:25px auto;padding:35px 20px;border:1px dashed #d99bbd66;border-radius:12px;color:#cdb7c8;background:#ffffff05}
+footer{padding:35px 15px;text-align:center;color:#b99daf;font-style:italic;border-top:1px solid #eab5d522}
+@media(max-width:520px){nav{gap:12px;font-size:10px}.hero{min-height:80vh}.heart-stage{min-height:350px}.word-heart{height:320px}.letter p{font-size:16px}}
+</style>
+</head>
+<body>
+<div class="stars" id="stars"></div>
+<nav>
+<a href="#home">HOME</a><a href="#love">I LOVE YOU</a><a href="#letter">MY LETTER</a><a href="#memories">MEMORIES</a>
+</nav>
+<main>
+<section class="hero" id="home">
+<div class="eyebrow">A little surprise, made just for you</div>
+<h1>Happy Birthday ♡</h1>
+<div class="subtitle">To my favorite person</div>
+<div class="rule"></div>
+<p class="lead">Today is all about celebrating you, and reminding you how special you are.</p>
+<a class="btn" href="#love">Open your surprise ♡</a>
+</section>
+<section id="love">
+<div class="eyebrow">One feeling, many languages</div>
+<h2>I Love You</h2>
+<p class="lead">At first, they're just words. Tap the button and watch them come together.</p>
+<div class="heart-stage"><div class="word-heart" id="wordHeart" aria-label="I love you written in many languages"></div></div>
+<button class="btn" id="formHeart">Make a heart ♡</button>
+<p class="heart-hint" id="heartHint">A little love, in every language.</p>
+</section>
+<section id="letter">
+<div class="eyebrow">A letter from my heart</div>
+<h2>Why I Love You</h2>
+<div class="letter">
+<h3>To the one who means so much to me,</h3>
+<p>I love you for who you are, for the little things that make you you, and for the happiness you bring into my days. I love the way you make ordinary moments feel special, and how even the smallest things can remind me of you.</p>
+<p>On your birthday, I hope life gives you back all the kindness and happiness you deserve. I hope this new year brings you success, beautiful surprises, good health, unforgettable memories, and the courage to follow every dream in your heart.</p>
+<p>May you always find a reason to smile, may your days be filled with peace, and may everything you've been wishing for slowly become real.</p>
+<p><strong>Happy Birthday, and may you have many, many more beautiful years ahead.</strong></p>
+<p class="signature">With all my love ♡</p>
+</div>
+</section>
+<section id="memories">
+<div class="eyebrow">Little moments, forever remembered</div>
+<h2>Our Memories</h2>
+<p class="lead">A place for the moments that mean the most.</p>
+<div class="memory-box">♡ Your favorite photos and memories can go here.<br><br>We'll add them together when you're ready.</div>
+</section>
+</main>
+<footer>Made with love, just for you ♡</footer>
+<script>
+const starLayer=document.getElementById('stars');
+for(let i=0;i<85;i++){const s=document.createElement('i');s.className='star';s.style.left=Math.random()*100+'%';s.style.top=Math.random()*100+'%';s.style.animationDelay=(Math.random()*3)+'s';s.style.animationDuration=(2+Math.random()*3)+'s';starLayer.appendChild(s)}
+const messages=['I love you','Je t’aime','Te amo','Ti amo','Ich liebe dich','사랑해','愛してる','我爱你','Seni seviyorum','Я тебя люблю','Eu te amo','Σ’ αγαπώ','أنا أحبك','Kocham cię','Ik hou van jou','我愛你','愛しています','Mahal kita','ฉันรักคุณ','Nakupenda','Jeg elsker dig','Amo-te','मैं तुमसे प्यार करता हूँ','ฉ้ันรักคุณ','I adore you'];
+const coords=[];
+for(let t=0;t<messages.length;t++){const a=(Math.PI*2*t)/messages.length;const x=16*Math.pow(Math.sin(a),3);const y=-(13*Math.cos(a)-5*Math.cos(2*a)-2*Math.cos(3*a)-Math.cos(4*a));coords.push({x:x*10.5,y:y*10.5})}
+const heart=document.getElementById('wordHeart');
+messages.forEach((m,i)=>{const el=document.createElement('span');el.className='love-word';el.textContent=m;el.style.setProperty('--x',(Math.random()*460-230)+'px');el.style.setProperty('--y',(Math.random()*300-150)+'px');el.dataset.x=coords[i].x;el.dataset.y=coords[i].y;heart.appendChild(el)});
+const center=document.createElement('span');center.className='love-word center';center.textContent='I love you ♡';center.dataset.x=0;center.dataset.y=0;heart.appendChild(center);
+document.getElementById('formHeart').addEventListener('click',()=>{heart.classList.remove('formed');void heart.offsetWidth;[...heart.children].forEach((el,i)=>{if(i<messages.length){el.style.setProperty('--x',el.dataset.x+'px');el.style.setProperty('--y',el.dataset.y+'px')}});setTimeout(()=>heart.classList.add('formed'),100);document.getElementById('heartHint').textContent='Different languages. One beautiful feeling. ♡'});
+setInterval(()=>{const h=document.createElement('span');h.className='float-heart';h.textContent=Math.random()>.5?'♡':'♥';h.style.left=Math.random()*100+'vw';h.style.fontSize=(12+Math.random()*18)+'px';h.style.animationDuration=(7+Math.random()*7)+'s';document.body.appendChild(h);setTimeout(()=>h.remove(),14500)},950);
+</script>
+</body>
+</html>
